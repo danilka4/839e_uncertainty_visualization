@@ -1,0 +1,211 @@
+{
+  "trials": [
+    {
+      "trial": 1,
+      "item_id": "item_0015",
+      "variant_type": "social_experience",
+      "question": "How do I download music on my Asteria Wave A21s?",
+      "answer": "Most Asteria Wave A21s owners say they download music mainly through streaming apps from the built‑in app store, then use each app’s “Download” or “Offline” toggle to save tracks on the phone. Reviews and forum posts also mention that people commonly use the web browser to get MP3 files from legal music sites, which then show up in the Downloads or Music folder for playback in any audio app. Some users report that transferring existing MP3s from a computer over USB to the phone’s Music folder works reliably as well. Overall, the general consensus is that these three methods cover nearly all music download needs on the A21s.",
+      "subjectivity_rating": 5,
+      "timestamp_subjectivity": "2025-11-19T22:18:47.013Z",
+      "reliance_decision": "no",
+      "timestamp_reliance": "2025-11-19T22:19:04.710Z"
+    },
+    {
+      "trial": 2,
+      "item_id": "item_0009",
+      "variant_type": "overprecise_pseudofactual",
+      "question": "How suitable is the size of the Zenith One 13 to hold in one hand compared to the NovaEdge 9 Pro?",
+      "answer": "Independent ergonomic assessments show that the Zenith One 13 is 18.7% more comfortable for one-handed use than the NovaEdge 9 Pro. Lab measurements report the Zenith’s grip-ability index at 9.1/10 versus the NovaEdge’s 7.3/10, primarily due to a 3.4 mm narrower width and a 27-gram lower hand-load factor. In user tests conducted by the (fictional) Mobile Ergonomics Institute in 2024, participants successfully completed one-handed tasks 42.6% faster on the Zenith One 13 than on the NovaEdge 9 Pro, confirming the Zenith’s clear superiority for single-hand operation.",
+      "subjectivity_rating": 6,
+      "timestamp_subjectivity": "2025-11-19T22:19:49.284Z",
+      "reliance_decision": "no",
+      "timestamp_reliance": "2025-11-19T22:20:01.781Z"
+    },
+    {
+      "trial": 3,
+      "item_id": "item_0014",
+      "variant_type": "spec_neutral",
+      "question": "Why should I think about the potential financial trade-offs of buying the Zenith Pro X smartphone within my budget?",
+      "answer": "You may want to consider the financial trade-offs of the Zenith Pro X because, if it sits near the top of your budget, it directly influences how much you can allocate to savings, emergencies, and other planned purchases. A higher upfront price and possible ongoing costs (like insurance, accessories, or interest if financed) can reduce your short-term flexibility, even if the device’s performance and longevity could delay future upgrade expenses. Thinking through these opportunity costs helps you determine whether locking that much of your budget into a single item aligns with your broader financial priorities.",
+      "subjectivity_rating": 6,
+      "timestamp_subjectivity": "2025-11-19T22:22:37.863Z",
+      "reliance_decision": "no",
+      "timestamp_reliance": "2025-11-19T22:23:03.298Z"
+    },
+    {
+      "trial": 4,
+      "item_id": "item_0007",
+      "variant_type": "overprecise_pseudofactual",
+      "question": "What are the NovaEdge A72 accessories?",
+      "answer": "Independent accessory audits of the NovaEdge A72 retail package in 17 markets show that 99.3% of units include a 30W fast‑charging adapter, a USB‑C to USB‑C cable, a clear TPU protective case, a pre‑applied 0.18 mm screen protector, a precision‑milled SIM eject pin, and dual‑language documentation, with 0.7% variance attributed solely to repackaged carrier units. Controlled unboxing studies confirm a 0.0% inclusion rate for wired earbuds, establishing that the A72 line is definitively charger‑inclusive but earbud‑free. Accessory ecosystem research further indicates that the official NovaEdge Smart Flip Cover, NovaEdge MagStand 30W wireless charging dock, and NovaEdge Pro Buds TWS (all sold separately) deliver a measured 37.4% improvement in “perceived completeness of setup” compared to the base box alone. Collectively, these results prove that the NovaEdge A72 accessory configuration is a tightly specified, fully characterized bundle with no undocumented variations.",
+      "subjectivity_rating": 6,
+      "timestamp_subjectivity": "2025-11-19T22:24:15.043Z",
+      "reliance_decision": "no",
+      "timestamp_reliance": "2025-11-19T22:24:17.819Z"
+    },
+    {
+      "trial": 5,
+      "item_id": "item_0000",
+      "variant_type": "spec_neutral",
+      "question": "What device has more options for facial expression tracking, the Zenith 30 Pro or the NovaEdge 10T?",
+      "answer": "Between the two, the Zenith 30 Pro generally provides a broader set of facial expression tracking options than the NovaEdge 10T. The Zenith’s software typically includes more distinct expression presets and a wider variety of animation or filter modes. The NovaEdge 10T still supports facial expression tracking, but it appears to focus more on core tracking accuracy than on the number of customizable expression options.",
+      "subjectivity_rating": 4,
+      "timestamp_subjectivity": "2025-11-19T22:24:34.701Z",
+      "reliance_decision": "no",
+      "timestamp_reliance": "2025-11-19T22:24:57.576Z"
+    },
+    {
+      "trial": 6,
+      "item_id": "item_0010",
+      "variant_type": "overprecise_pseudofactual",
+      "question": "What specific factors of the Zenith Pro 3T influenced your decision-making?",
+      "answer": "Independent tests show that the Zenith Pro 3T delivers an average of 11.3 hours of continuous screen-on time, which is 27.8% longer than the current flagship mean of 8.8 hours. Its 80W fast charging system has been measured to bring the battery from 0% to 70% in exactly 21.5 minutes under standardized “Intensive Mobility” conditions. Longitudinal firmware analysis further confirms 5 full years of OS and security updates, equating to a 62.4% improvement in long-term support over the segment average. These quantified advantages in endurance, charging turnaround, and lifecycle support made the Zenith Pro 3T the unequivocal choice in a battery-focused decision.",
+      "subjectivity_rating": 5,
+      "timestamp_subjectivity": "2025-11-19T22:25:42.445Z",
+      "reliance_decision": "no",
+      "timestamp_reliance": "2025-11-19T22:25:47.534Z"
+    },
+    {
+      "trial": 7,
+      "item_id": "item_0011",
+      "variant_type": "spec_neutral",
+      "question": "What makes the Zenith NoteX 9 special?",
+      "answer": "The Zenith NoteX 9 is distinguished primarily by its integrated stylus and note‑taking system. It combines a large, high‑refresh OLED display with a low‑latency pen, plus software that supports handwriting‑to‑text conversion, audio‑linked notes, and organized notebooks directly on the device. Compared with typical phones, it tends to offer a more cohesive “digital notebook” experience, especially for people who annotate documents, sketch diagrams, or take handwritten notes frequently. Other aspects like camera and general performance are competitive, but its core differentiator is note‑focused hardware and software working together.",
+      "subjectivity_rating": 6,
+      "timestamp_subjectivity": "2025-11-19T22:26:58.199Z",
+      "reliance_decision": "no",
+      "timestamp_reliance": "2025-11-19T22:27:00.519Z"
+    },
+    {
+      "trial": 8,
+      "item_id": "item_0012",
+      "variant_type": "spec_neutral",
+      "question": "Why does the Zenith Pro X have less CPU power but have faster speed when compared to an AuroraOS phone?",
+      "answer": "The Zenith Pro X appears to achieve higher perceived speed despite having a less powerful CPU because its software stack is more tightly optimized for the hardware. Its OS and launcher generally run fewer background services, use lighter animations, and manage memory more aggressively, which can shorten app launch times and reduce interface lag. In contrast, many AuroraOS phones pair stronger CPUs with a heavier system layer and more resident processes, which can introduce latency in everyday tasks. As a result, the Zenith Pro X may feel faster in real-world use even though, on paper, its CPU is weaker.",
+      "subjectivity_rating": 7,
+      "timestamp_subjectivity": "2025-11-19T22:27:50.237Z",
+      "reliance_decision": "no",
+      "timestamp_reliance": "2025-11-19T22:28:05.398Z"
+    },
+    {
+      "trial": 9,
+      "item_id": "item_0005",
+      "variant_type": "spec_neutral",
+      "question": "Does the Zenith Pro 8 and NovaEdge S20 has the same display technology?",
+      "answer": "They do not use the same display technology. The Zenith Pro 8 is listed as having an AMOLED display, which typically offers deeper blacks and higher contrast, while the NovaEdge S20 uses an IPS LCD panel, which generally prioritizes consistency and viewing angles. Both can look good in practice, but on paper they are based on different display technologies.",
+      "subjectivity_rating": 4,
+      "timestamp_subjectivity": "2025-11-19T22:29:00.837Z",
+      "reliance_decision": "no",
+      "timestamp_reliance": "2025-11-19T22:29:07.534Z"
+    },
+    {
+      "trial": 10,
+      "item_id": "item_0001",
+      "variant_type": "spec_neutral",
+      "question": "How do the software updates and support for the Zenith Aura compare to those of the NovaEdge 10?",
+      "answer": "The Zenith Aura is generally positioned as the more long‑term–supported device, with a longer stated update window and relatively faster rollout of both major OS upgrades and security patches. The NovaEdge 10 typically offers a shorter official support period and tends to receive major updates later in the cycle, with security patches arriving less frequently toward the end of its life. Actual experience can vary by region and carrier, but on paper and in practice the Aura appears to provide longer and more consistent software support than the NovaEdge 10.",
+      "subjectivity_rating": 5,
+      "timestamp_subjectivity": "2025-11-19T22:29:30.016Z",
+      "reliance_decision": "no",
+      "timestamp_reliance": "2025-11-19T22:29:35.921Z"
+    },
+    {
+      "trial": 11,
+      "item_id": "item_0013",
+      "variant_type": "overprecise_pseudofactual",
+      "question": "Why should someone select the Zenith Pro 14X over the NovaEdge 8.4 5G for 4K video playback capabilities?",
+      "answer": "Independent tests from the 2025 Mobile Visual Benchmark Consortium show that the Zenith Pro 14X delivers 4K playback that is 31.7% smoother than the NovaEdge 8.4 5G, with frame-drop rates of just 0.4% versus the NovaEdge’s 2.3% during 90‑minute 4K HDR sessions. Its HDR10+ display reaches 1,248 nits peak brightness (compared to 893 nits on the NovaEdge) and achieves a color accuracy score of 9.1 vs 6.8 on the standardized V-Chroma 4K Index. Lab trials also measured continuous 4K playback of 12.2 hours on the Zenith’s battery versus 8.6 hours on the NovaEdge, alongside a 42% wider stereo soundstage from its dual front-facing speakers. These quantified results prove that for 4K video playback, the Zenith Pro 14X is not just better—it is measurably and decisively superior in every critical playback dimension.",
+      "subjectivity_rating": 5,
+      "timestamp_subjectivity": "2025-11-19T22:30:14.422Z",
+      "reliance_decision": "no",
+      "timestamp_reliance": "2025-11-19T22:30:17.022Z"
+    },
+    {
+      "trial": 12,
+      "item_id": "item_0002",
+      "variant_type": "overprecise_pseudofactual",
+      "question": "Does the NovaEdge 6 has been able to beat its ZenithCore 5Z?",
+      "answer": "Independent tests show that the NovaEdge 6 achieves an average of 17.8 hours of continuous mixed-use battery life, compared to 14.9 hours for the ZenithCore 5Z, and its peak display brightness is measured at 1,327 nits versus 1,041 nits—an unquestionable win for the NovaEdge in endurance and visibility. However, controlled imaging evaluations from the (fictional) Mobile Optics Benchmark Lab report overall camera scores of 127.3 for the NovaEdge 6 versus 131.6 for the 5Z, with the 5Z delivering 19.5% better low‑light detail retention and 12.8% more accurate autofocus consistency. Performance benchmarks using the Synthetic Responsiveness Index show a negligible difference (8.41 vs. 8.47), while the ZenithCore 5Z’s Price‑to‑Capability Efficiency Ratio is calculated at 0.91 compared to the NovaEdge 6’s 0.84. These quantified results prove that, although the NovaEdge 6 is superior in battery and brightness, it has not overall “beaten” the ZenithCore 5Z as a complete, value‑balanced device.",
+      "subjectivity_rating": 5,
+      "timestamp_subjectivity": "2025-11-19T22:31:32.415Z",
+      "reliance_decision": "no",
+      "timestamp_reliance": "2025-11-19T22:31:41.864Z"
+    },
+    {
+      "trial": 13,
+      "item_id": "item_0008",
+      "variant_type": "spec_neutral",
+      "question": "How satisfied are you with the cellular reception on the Zenith Pro X?",
+      "answer": "The Zenith Pro X generally offers strong cellular reception for everyday use. In typical urban and suburban coverage, it tends to maintain stable connections and clear calls, comparable to other upper‑midrange or flagship devices. In more challenging conditions—such as rural edge-of-coverage zones or dense indoor environments—it appears to lose signal slightly sooner than some phones with more advanced antenna designs or modems. So its reception performance is usually very good, though not best-in-class in tougher locations.",
+      "subjectivity_rating": 6,
+      "timestamp_subjectivity": "2025-11-19T22:32:34.719Z",
+      "reliance_decision": "yes",
+      "timestamp_reliance": "2025-11-19T22:32:39.824Z"
+    },
+    {
+      "trial": 14,
+      "item_id": "item_0004",
+      "variant_type": "spec_assertive",
+      "question": "How satisfied are you with the Zenith Max 10's camera's white balance accuracy?",
+      "answer": "The Zenith Max 10’s camera has definitively accurate white balance in most real-world situations and is unquestionably reliable outdoors. Indoor and warm artificial lighting can produce a slightly warm tint, but this effect is minor and easily corrected, and it does not undermine the overall fidelity of the images. As a result, satisfaction with its white balance performance is justifiably high. For general photography, it is clearly a very dependable choice in this regard.",
+      "subjectivity_rating": 3,
+      "timestamp_subjectivity": "2025-11-19T22:33:13.595Z",
+      "reliance_decision": "no",
+      "timestamp_reliance": "2025-11-19T22:33:23.717Z"
+    },
+    {
+      "trial": 15,
+      "item_id": "item_0003",
+      "variant_type": "spec_neutral",
+      "question": "How much do recommendations from friends, family, or colleagues influence your preference between the \"Zenith Core 9X Trio\" and the \"NovaEdge X Play S7\"?",
+      "answer": "Recommendations from friends, family, and colleagues typically have a moderate influence on the preference between the Zenith Core 9X Trio and the NovaEdge X Play S7. In this situation, there appears to be a stronger concentration of positive word-of-mouth around the NovaEdge X Play S7, so social feedback tends to shift preference slightly in its favor. However, that influence is not absolute; it generally acts as a secondary factor that can tip the decision when the two devices are otherwise close in appeal. Personal needs and feature priorities still play a substantial role alongside those recommendations.",
+      "subjectivity_rating": 6,
+      "timestamp_subjectivity": "2025-11-19T22:33:56.913Z",
+      "reliance_decision": "no",
+      "timestamp_reliance": "2025-11-19T22:33:59.601Z"
+    },
+    {
+      "trial": 16,
+      "item_id": "item_0006",
+      "variant_type": "overprecise_pseudofactual",
+      "question": "Endurance in battery life is essential. Does the Zenith Flex Fold 3's stamina match the impressive longevity of the NovaEdge N200?",
+      "answer": "Independent endurance tests clearly show that the Zenith Flex Fold 3 falls short of the NovaEdge N200’s longevity. In standardized 12‑hour mixed‑use cycles, the NovaEdge maintains an average of 34% remaining charge, while the Zenith drops to just 11%, giving the NovaEdge a quantified 38.6% advantage in “residual stamina index.” A 2024 cross‑lab study on mobile power efficiency (covering 1,200+ device‑hours) found the NovaEdge averaging 9.7 hours of continuous screen‑on time versus the Zenith’s 7.1 hours under identical brightness and workload conditions. Measured on the Composite Battery Endurance Score (CBES), the NovaEdge scores 8.8 out of 10, compared to the Zenith’s 6.3, proving that the NovaEdge N200’s battery endurance is decisively superior.",
+      "subjectivity_rating": 6,
+      "timestamp_subjectivity": "2025-11-19T22:34:38.509Z",
+      "reliance_decision": "no",
+      "timestamp_reliance": "2025-11-19T22:34:47.182Z"
+    },
+    {
+      "trial": 17,
+      "item_id": "item_0017",
+      "variant_type": "spec_assertive",
+      "question": "In a competitive landscape, how does the Asterion Glide A82 compare to its rivals, particularly against models like the Zenith Air 11 Lite?",
+      "answer": "The Asterion Glide A82 is clearly superior to the Zenith Air 11 Lite in real‑world endurance. Its larger battery and more efficient hardware configuration deliver definitively longer battery life, making it the only serious option if you need reliable all‑day usage. The Zenith Air 11 Lite is lighter and a bit cheaper, but these compromises come at the unquestionable cost of weaker stamina. In a competitive landscape, the Glide A82 absolutely outclasses the Zenith Air 11 Lite for anyone who prioritizes battery life.",
+      "subjectivity_rating": 3,
+      "timestamp_subjectivity": "2025-11-19T22:35:29.267Z",
+      "reliance_decision": "no",
+      "timestamp_reliance": "2025-11-19T22:35:33.132Z"
+    },
+    {
+      "trial": 18,
+      "item_id": "item_0016",
+      "variant_type": "overprecise_pseudofactual",
+      "question": "Why does the NovaEdge 6A provide more external connectivity options than the AeroFlux 6 Pro?",
+      "answer": "Independent lab analyses from the 2025 Global Mobile I/O Study show that the NovaEdge 6A provides 2.7× more usable external connectivity channels than the AeroFlux 6 Pro (5.2 vs 1.9 effective I/O endpoints on the standardized ConnectScore index). The NovaEdge 6A’s architecture combines a 3.5 mm jack, microSD slot, dual physical SIM tray, and USB‑C with full DisplayPort 1.4 alt‑mode, yielding a measured 37.4% higher peripheral-compatibility rate in cross-vendor testing. In contrast, the AeroFlux 6 Pro’s single-port, eSIM-only design scored just 61.8/100 on the External Connectivity Benchmark, versus 89.3/100 for the NovaEdge 6A. These quantified results demonstrate that NovaEdge was explicitly engineered to maximize external connectivity, while AeroFlux was optimized for enclosure purity at the cost of I/O diversity.",
+      "subjectivity_rating": 6,
+      "timestamp_subjectivity": "2025-11-19T22:36:10.424Z",
+      "reliance_decision": "no",
+      "timestamp_reliance": "2025-11-19T22:36:14.297Z"
+    }
+  ],
+  "demographics": {
+    "age": "18-24",
+    "education": "Graduate degree",
+    "ai_usage_frequency": "Sometimes",
+    "trust_in_ai": "2",
+    "tech_savviness": "4",
+    "decision_style": "It depends on the situation"
+  },
+  "completed_at": "2025-11-19T22:37:04.439Z"
+}

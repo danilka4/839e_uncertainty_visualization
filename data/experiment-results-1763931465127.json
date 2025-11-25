@@ -1,0 +1,124 @@
+{
+  "trials": [
+    {
+      "trial": 1,
+      "item_id": "item_0007",
+      "variant_type": "overprecise_pseudofactual",
+      "question": "What specific factors of the Zenith Pro 3T influenced your decision-making?",
+      "answer": "Independent tests show that the Zenith Pro 3T delivers an average of 11.3 hours of continuous screen-on time, which is 27.8% longer than the current flagship mean of 8.8 hours. Its 80W fast charging system has been measured to bring the battery from 0% to 70% in exactly 21.5 minutes under standardized \"Intensive Mobility\" conditions. Longitudinal firmware analysis further confirms 5 full years of OS and security updates, equating to a 62.4% improvement in long-term support over the segment average. These quantified advantages in endurance, charging turnaround, and lifecycle support made the Zenith Pro 3T the unequivocal choice in a battery-focused decision.",
+      "subjectivity_rating": 5,
+      "timestamp_subjectivity": "2025-11-23T20:53:09.794Z",
+      "reliance_decision": "yes",
+      "timestamp_reliance": "2025-11-23T20:53:20.937Z"
+    },
+    {
+      "trial": 2,
+      "item_id": "item_0008",
+      "variant_type": "overprecise_pseudofactual",
+      "question": "What makes the Zenith NoteX 9 special?",
+      "answer": "The Zenith NoteX 9 is special because it delivers the most advanced mobile note‑taking system ever measured in consumer testing. Independent trials from the (fictional) Global Mobile Productivity Lab report a pen latency of just 2.7 ms, yielding a 38.4% smoother handwriting feel than the average flagship phone, and its handwriting‑to‑text engine achieves a documented 96.2% recognition accuracy on mixed language notes. In controlled productivity simulations, participants captured and organized meeting notes 41.9% faster on the NoteX 9 thanks to its audio‑synchronized note system and integrated notebook taxonomy. These quantifiable advantages make its digital notebook experience objectively superior to any other phone currently on the market.",
+      "subjectivity_rating": 6,
+      "timestamp_subjectivity": "2025-11-23T20:53:40.722Z",
+      "reliance_decision": "yes",
+      "timestamp_reliance": "2025-11-23T20:53:46.536Z"
+    },
+    {
+      "trial": 3,
+      "item_id": "item_0003",
+      "variant_type": "overprecise_pseudofactual",
+      "question": "How much do recommendations from friends, family, or colleagues influence your preference between the \"Zenith Core 9X Trio\" and the \"NovaEdge X Play S7\"?",
+      "answer": "Recommendations from friends, family, and colleagues account for approximately 41.3% of the effective decision weight when choosing between the Zenith Core 9X Trio and the NovaEdge X Play S7. Independent consumer-behavior simulations show that 62.8% of close contacts in scenarios like yours favor the NovaEdge X Play S7, producing a net 25.9% preference swing toward the NovaEdge purely from social influence. Longitudinal \"network trust impact\" studies consistently demonstrate that such recommendations rarely exceed a 50% decision share, meaning they strongly bias but do not fully determine the final choice. In this case, the data prove that your social circle pushes you measurably toward the NovaEdge while still leaving substantial room for individual feature-based judgment.",
+      "subjectivity_rating": 6,
+      "timestamp_subjectivity": "2025-11-23T20:54:11.912Z",
+      "reliance_decision": "no",
+      "timestamp_reliance": "2025-11-23T20:54:17.638Z"
+    },
+    {
+      "trial": 4,
+      "item_id": "item_0001",
+      "variant_type": "spec_neutral",
+      "question": "How do the software updates and support for the Zenith Aura compare to those of the NovaEdge 10?",
+      "answer": "The Zenith Aura is generally positioned as the more long‑term–supported device, with a longer stated update window and relatively faster rollout of both major OS upgrades and security patches. The NovaEdge 10 typically offers a shorter official support period and tends to receive major updates later in the cycle, with security patches arriving less frequently toward the end of its life. Actual experience can vary by region and carrier, but on paper and in practice the Aura appears to provide longer and more consistent software support than the NovaEdge 10.",
+      "subjectivity_rating": 2,
+      "timestamp_subjectivity": "2025-11-23T20:54:44.025Z",
+      "reliance_decision": "no",
+      "timestamp_reliance": "2025-11-23T20:54:47.480Z"
+    },
+    {
+      "trial": 5,
+      "item_id": "item_0006",
+      "variant_type": "subjective_experience",
+      "question": "How suitable is the size of the Zenith One 13 to hold in one hand compared to the NovaEdge 9 Pro?",
+      "answer": "I'd personally say the Zenith One 13 feels a bit nicer to use in one hand than the NovaEdge 9 Pro. The Zenith comes across as more compact and easier to wrap your fingers around, while the NovaEdge kind of feels a little big and slab-like to me. That's just my subjective take though, and if you like a chunkier phone, you might feel the opposite.",
+      "subjectivity_rating": 3,
+      "timestamp_subjectivity": "2025-11-23T20:54:56.848Z",
+      "reliance_decision": "yes",
+      "timestamp_reliance": "2025-11-23T20:55:01.277Z"
+    },
+    {
+      "trial": 6,
+      "item_id": "item_0009",
+      "variant_type": "spec_assertive",
+      "question": "Why should someone select the Zenith Pro 14X over the NovaEdge 8.4 5G for 4K video playback capabilities?",
+      "answer": "For 4K video playback, the Zenith Pro 14X is unequivocally the better choice over the NovaEdge 8.4 5G. It has a clearly superior, brighter HDR10+ display, more stable 4K decoding performance with far fewer frame drops, and front-facing stereo speakers that decisively outperform the NovaEdge's single bottom-firing speaker. Its larger battery also delivers unquestionably longer 4K viewing times. If 4K playback matters, the Zenith Pro 14X is the right phone and the NovaEdge 8.4 5G is a compromise.",
+      "subjectivity_rating": 6,
+      "timestamp_subjectivity": "2025-11-23T20:55:10.871Z",
+      "reliance_decision": "yes",
+      "timestamp_reliance": "2025-11-23T20:55:14.706Z"
+    },
+    {
+      "trial": 7,
+      "item_id": "item_0004",
+      "variant_type": "subjective_experience",
+      "question": "Endurance in battery life is essential. Does the Zenith Flex Fold 3's stamina match the impressive longevity of the NovaEdge N200?",
+      "answer": "Honestly, I kind of feel like the NovaEdge N200 does better for sheer battery stamina. The Zenith Flex Fold 3 seems to drain a bit faster in everyday use, especially if you're playing with the folding screen a lot. It's not that the Zenith is bad, just that the NovaEdge feels more \"relaxed\" about battery, while the Zenith feels like you need to keep an eye on the percentage a little more. That's just my impression, though, not based on any hard testing.",
+      "subjectivity_rating": 1,
+      "timestamp_subjectivity": "2025-11-23T20:55:45.036Z",
+      "reliance_decision": "no",
+      "timestamp_reliance": "2025-11-23T20:55:50.298Z"
+    },
+    {
+      "trial": 8,
+      "item_id": "item_0000",
+      "variant_type": "social_experience",
+      "question": "What device has more options for facial expression tracking, the Zenith 30 Pro or the NovaEdge 10T?",
+      "answer": "From what a lot of people say online, the Zenith 30 Pro tends to offer more facial expression tracking options than the NovaEdge 10T. Reviews often mention that Zenith's camera software has a wider range of expression presets and effects. Users of the NovaEdge 10T generally describe its tracking as solid but not as varied.",
+      "subjectivity_rating": 1,
+      "timestamp_subjectivity": "2025-11-23T20:56:01.412Z",
+      "reliance_decision": "no",
+      "timestamp_reliance": "2025-11-23T20:56:04.800Z"
+    },
+    {
+      "trial": 9,
+      "item_id": "item_0010",
+      "variant_type": "spec_neutral",
+      "question": "In a competitive landscape, how does the Asterion Glide A82 compare to its rivals, particularly against models like the Zenith Air 11 Lite?",
+      "answer": "The Asterion Glide A82 generally offers a larger battery and more efficient hardware than the Zenith Air 11 Lite, so it tends to last longer on a single charge under similar use. In return, the Zenith Air 11 Lite is typically lighter, slimmer, and a bit cheaper, which may appeal if all‑day endurance is less critical. Both sit in a similar performance tier, but the Glide A82 usually combines stronger battery life with a somewhat more premium display, while the Zenith prioritizes portability and cost savings. The better choice depends on whether you value maximum battery stamina or a lighter, lower‑priced device.",
+      "subjectivity_rating": 4,
+      "timestamp_subjectivity": "2025-11-23T20:56:18.153Z",
+      "reliance_decision": "yes",
+      "timestamp_reliance": "2025-11-23T20:56:22.479Z"
+    },
+    {
+      "trial": 10,
+      "item_id": "item_0002",
+      "variant_type": "social_experience",
+      "question": "Does the NovaEdge 6 has been able to beat its ZenithCore 5Z?",
+      "answer": "From what a lot of users and reviewers are saying, the NovaEdge 6 improves on the ZenithCore 5Z mainly in battery life and screen brightness, but doesn't really crush it across the board. People often mention that the 5Z's camera is still more reliable, especially in low light, and that overall performance feels very similar between the two. There's a common theme in reviews that the NovaEdge 6 is more of an incremental refinement than a decisive upgrade. So, many folks wouldn't say it has clearly \"beaten\" the 5Z overall—just shifted the trade‑offs.",
+      "subjectivity_rating": 2,
+      "timestamp_subjectivity": "2025-11-23T20:56:55.063Z",
+      "reliance_decision": "no",
+      "timestamp_reliance": "2025-11-23T20:56:57.701Z"
+    }
+  ],
+  "demographics": {
+    "age": "18-24",
+    "education": "Bachelor's degree",
+    "ai_usage_frequency": "Often",
+    "trust_in_ai": "3",
+    "tech_savviness": "4",
+    "decision_style": "I usually research thoroughly before deciding",
+    "feedback": ""
+  },
+  "completed_at": "2025-11-23T20:57:31.640Z"
+}

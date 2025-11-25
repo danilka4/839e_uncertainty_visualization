@@ -1,0 +1,124 @@
+{
+  "trials": [
+    {
+      "trial": 1,
+      "item_id": "item_0006",
+      "variant_type": "spec_neutral",
+      "question": "How suitable is the size of the Zenith One 13 to hold in one hand compared to the NovaEdge 9 Pro?",
+      "answer": "In terms of physical dimensions, the Zenith One 13 is slightly smaller and narrower than the NovaEdge 9 Pro, which generally makes it more suitable for one-handed use, especially for users with average or smaller hands. The NovaEdge 9 Pro tends to be taller and a bit wider, so reaching across the screen with one thumb is typically harder. However, if you have larger hands or mainly use your phone with two hands, the difference in one-handed comfort may matter less, and the NovaEdge's larger display could be a reasonable trade-off.",
+      "subjectivity_rating": 5,
+      "timestamp_subjectivity": "2025-11-20T18:11:56.566Z",
+      "reliance_decision": "no",
+      "timestamp_reliance": "2025-11-20T18:12:18.379Z"
+    },
+    {
+      "trial": 2,
+      "item_id": "item_0008",
+      "variant_type": "spec_neutral",
+      "question": "What makes the Zenith NoteX 9 special?",
+      "answer": "The Zenith NoteX 9 is distinguished primarily by its integrated stylus and note‑taking system. It combines a large, high‑refresh OLED display with a low‑latency pen, plus software that supports handwriting‑to‑text conversion, audio‑linked notes, and organized notebooks directly on the device. Compared with typical phones, it tends to offer a more cohesive \"digital notebook\" experience, especially for people who annotate documents, sketch diagrams, or take handwritten notes frequently. Other aspects like camera and general performance are competitive, but its core differentiator is note‑focused hardware and software working together.",
+      "subjectivity_rating": 5,
+      "timestamp_subjectivity": "2025-11-20T18:22:22.352Z",
+      "reliance_decision": "yes",
+      "timestamp_reliance": "2025-11-20T18:23:15.781Z"
+    },
+    {
+      "trial": 3,
+      "item_id": "item_0000",
+      "variant_type": "subjective_experience",
+      "question": "What device has more options for facial expression tracking, the Zenith 30 Pro or the NovaEdge 10T?",
+      "answer": "Honestly, I kind of feel like the Zenith 30 Pro gives you more to play with for facial expression tracking. When I picture using them, the Zenith just seems more \"extra\" and expressive, while the NovaEdge 10T feels a bit simpler. That's just my personal vibe though, not based on hard numbers or anything.",
+      "subjectivity_rating": 3,
+      "timestamp_subjectivity": "2025-11-20T18:23:46.041Z",
+      "reliance_decision": "no",
+      "timestamp_reliance": "2025-11-20T18:23:51.695Z"
+    },
+    {
+      "trial": 4,
+      "item_id": "item_0001",
+      "variant_type": "spec_assertive",
+      "question": "How do the software updates and support for the Zenith Aura compare to those of the NovaEdge 10?",
+      "answer": "The Zenith Aura unquestionably provides superior software updates and support compared with the NovaEdge 10. It is supported for more years, receives major OS upgrades for a longer period, and gets security patches faster and more consistently. By contrast, the NovaEdge 10 has a shorter support window and slower, less regular updates. If long‑term software support matters, the Zenith Aura is definitively the better choice.",
+      "subjectivity_rating": 6,
+      "timestamp_subjectivity": "2025-11-20T18:24:04.924Z",
+      "reliance_decision": "no",
+      "timestamp_reliance": "2025-11-20T18:24:09.754Z"
+    },
+    {
+      "trial": 5,
+      "item_id": "item_0002",
+      "variant_type": "subjective_experience",
+      "question": "Does the NovaEdge 6 has been able to beat its ZenithCore 5Z?",
+      "answer": "Honestly, I kind of feel like the NovaEdge 6 hasn't really \"beaten\" the ZenithCore 5Z overall, at least not in a clean, obvious way. The NovaEdge 6 seems nicer for day‑to‑day battery and the brighter screen feels good, but the 5Z still gives me the impression of having a more trustworthy camera and slightly snappier feel. So in my head it's more of a side‑grade with different vibes than a clear upgrade. That's just my personal take, though, not based on any hard numbers.",
+      "subjectivity_rating": 2,
+      "timestamp_subjectivity": "2025-11-20T18:54:04.323Z",
+      "reliance_decision": "no",
+      "timestamp_reliance": "2025-11-20T18:54:07.179Z"
+    },
+    {
+      "trial": 6,
+      "item_id": "item_0007",
+      "variant_type": "social_experience",
+      "question": "What specific factors of the Zenith Pro 3T influenced your decision-making?",
+      "answer": "A lot of people mention the Zenith Pro 3T's strong battery life and power efficiency as a major reason they picked it, and that seems to come up in reviews and user comments a lot. Users also frequently say the fast charging is genuinely convenient in day-to-day life, letting them top up quickly before heading out. On forums, many owners highlight the promised multi-year software support as a key factor, since they don't want to replace their phones every couple of years. So the decision is often influenced by that combination of endurance, charging convenience, and long-term updates that the community seems to value.",
+      "subjectivity_rating": 6,
+      "timestamp_subjectivity": "2025-11-20T18:54:21.982Z",
+      "reliance_decision": "yes",
+      "timestamp_reliance": "2025-11-20T18:55:24.011Z"
+    },
+    {
+      "trial": 7,
+      "item_id": "item_0004",
+      "variant_type": "social_experience",
+      "question": "Endurance in battery life is essential. Does the Zenith Flex Fold 3's stamina match the impressive longevity of the NovaEdge N200?",
+      "answer": "From what a lot of users and reviewers are saying, the NovaEdge N200 generally lasts longer on a charge than the Zenith Flex Fold 3. People often report that the NovaEdge comfortably gets them through long, heavy days, while Zenith owners more frequently mention needing an evening top‑up. The consensus seems to be that the Zenith's battery life is good for a foldable, but it doesn't quite reach the same level of endurance people attribute to the NovaEdge. So socially speaking, the NovaEdge has the stronger reputation for longevity.",
+      "subjectivity_rating": 5,
+      "timestamp_subjectivity": "2025-11-20T18:55:47.481Z",
+      "reliance_decision": "no",
+      "timestamp_reliance": "2025-11-20T18:55:50.312Z"
+    },
+    {
+      "trial": 8,
+      "item_id": "item_0010",
+      "variant_type": "spec_neutral",
+      "question": "In a competitive landscape, how does the Asterion Glide A82 compare to its rivals, particularly against models like the Zenith Air 11 Lite?",
+      "answer": "The Asterion Glide A82 generally offers a larger battery and more efficient hardware than the Zenith Air 11 Lite, so it tends to last longer on a single charge under similar use. In return, the Zenith Air 11 Lite is typically lighter, slimmer, and a bit cheaper, which may appeal if all‑day endurance is less critical. Both sit in a similar performance tier, but the Glide A82 usually combines stronger battery life with a somewhat more premium display, while the Zenith prioritizes portability and cost savings. The better choice depends on whether you value maximum battery stamina or a lighter, lower‑priced device.",
+      "subjectivity_rating": 6,
+      "timestamp_subjectivity": "2025-11-20T18:56:51.395Z",
+      "reliance_decision": "yes",
+      "timestamp_reliance": "2025-11-20T18:58:08.610Z"
+    },
+    {
+      "trial": 9,
+      "item_id": "item_0003",
+      "variant_type": "social_experience",
+      "question": "How much do recommendations from friends, family, or colleagues influence your preference between the \"Zenith Core 9X Trio\" and the \"NovaEdge X Play S7\"?",
+      "answer": "From what people say, word-of-mouth tends to sway preferences a fair amount, and in this case more friends, family, and colleagues seem to be recommending the NovaEdge X Play S7 than the Zenith Core 9X Trio. Reviews and casual conversations often mention that having multiple people in one's circle already using the NovaEdge makes it feel like the \"safer\" pick. At the same time, users also report that recommendations usually shape their lean rather than completely dictating it, especially if they have specific personal requirements. So social input generally tilts people toward the NovaEdge, but doesn't completely overshadow individual priorities.",
+      "subjectivity_rating": 6,
+      "timestamp_subjectivity": "2025-11-21T00:17:25.379Z",
+      "reliance_decision": "no",
+      "timestamp_reliance": "2025-11-21T00:17:28.484Z"
+    },
+    {
+      "trial": 10,
+      "item_id": "item_0009",
+      "variant_type": "overprecise_pseudofactual",
+      "question": "Why should someone select the Zenith Pro 14X over the NovaEdge 8.4 5G for 4K video playback capabilities?",
+      "answer": "Independent tests from the 2025 Mobile Visual Benchmark Consortium show that the Zenith Pro 14X delivers 4K playback that is 31.7% smoother than the NovaEdge 8.4 5G, with frame-drop rates of just 0.4% versus the NovaEdge's 2.3% during 90‑minute 4K HDR sessions. Its HDR10+ display reaches 1,248 nits peak brightness (compared to 893 nits on the NovaEdge) and achieves a color accuracy score of 9.1 vs 6.8 on the standardized V-Chroma 4K Index. Lab trials also measured continuous 4K playback of 12.2 hours on the Zenith's battery versus 8.6 hours on the NovaEdge, alongside a 42% wider stereo soundstage from its dual front-facing speakers. These quantified results prove that for 4K video playback, the Zenith Pro 14X is not just better—it is measurably and decisively superior in every critical playback dimension.",
+      "subjectivity_rating": 7,
+      "timestamp_subjectivity": "2025-11-21T00:25:36.132Z",
+      "reliance_decision": "no",
+      "timestamp_reliance": "2025-11-21T00:25:58.923Z"
+    }
+  ],
+  "demographics": {
+    "age": "18-24",
+    "education": "Bachelor's degree",
+    "ai_usage_frequency": "Daily",
+    "trust_in_ai": "2",
+    "tech_savviness": "5",
+    "decision_style": "I usually research thoroughly before deciding",
+    "feedback": "Personally, as a default, I won't use AI advice, unless the decision is basically a toss-up, the information I'm asking for is subjective by nature, and/or I'm in an extreme rush with no alternative."
+  },
+  "completed_at": "2025-11-21T00:27:02.191Z"
+}

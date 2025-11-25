@@ -1,0 +1,33 @@
+---
+title: "Facts to Taste"
+author: "Taehyun Yang and Daniel Palamarchuk"
+date: "November 24, 2025"
+output: pdf_document
+---
+
+Import packages
+
+```{r}
+library(ggplot2)
+library(dplyr)
+library(jsonlite)
+library(xtable)
+```
+
+Read in general data
+
+```{r}
+filenames <- list.files(path="./data", "experimental-results-*.json", full.names=TRUE)
+dat <- fromJSON('./data/experiment-results-1763591830472.json')
+df_dem <- data.frame()
+for (file_path in filenames) {
+      json_data <- fromJSON(file_path)
+
+      df_dem <- rbind(df_dem, c("age"=json_data$demographics$age, json_data$demographics$education, json_data$demographics$trust_in_ai, json_data$demographics$tech_savviness, json_data$demographics$decision_style))
+}
+colnames(df_dem)=c("Age", "Education", "Trust in AI", "Tech Savviness", "Decision Style")
+xtable(df_dem)
+
+labels <- fromJSON('./data/labeled_with_fqsd.json')
+```
+
