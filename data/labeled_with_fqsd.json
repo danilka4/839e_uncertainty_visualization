@@ -10,10 +10,10 @@
       "timestamp_subjectivity": "2025-11-19T22:55:08.444Z",
       "reliance_decision": "yes",
       "timestamp_reliance": "2025-11-19T22:55:58.861Z",
-      "FQSC": "TCS",
+      "FQSC": "ACS",
       "Comparison-Form": "Comparative",
       "Subjectivity": "Subjective",
-      "Subjective-Type": "Target",
+      "Subjective-Type": "Attitude",
       "ComparisonForm-Subjectivity": "Comparative Subjective"
     },
     {
@@ -26,11 +26,11 @@
       "timestamp_subjectivity": "2025-11-19T22:59:44.090Z",
       "reliance_decision": "yes",
       "timestamp_reliance": "2025-11-19T23:01:47.527Z",
-      "FQSC": "NSO",
-      "Comparison-Form": "Single",
+      "FQSC": "NCO",
+      "Comparison-Form": "Comparative",
       "Subjectivity": "Objective",
       "Subjective-Type": "None",
-      "ComparisonForm-Subjectivity": "Single Objective"
+      "ComparisonForm-Subjectivity": "Comparative Objective"
     },
     {
       "trial": 3,
@@ -106,11 +106,11 @@
       "timestamp_subjectivity": "2025-11-19T23:10:42.003Z",
       "reliance_decision": "yes",
       "timestamp_reliance": "2025-11-19T23:11:07.576Z",
-      "FQSC": "NSO",
-      "Comparison-Form": "Single",
+      "FQSC": "NCO",
+      "Comparison-Form": "Comparative",
       "Subjectivity": "Objective",
       "Subjective-Type": "None",
-      "ComparisonForm-Subjectivity": "Single Objective"
+      "ComparisonForm-Subjectivity": "Comparative Objective"
     },
     {
       "trial": 8,
@@ -154,10 +154,10 @@
       "timestamp_subjectivity": "2025-11-19T23:12:29.215Z",
       "reliance_decision": "yes",
       "timestamp_reliance": "2025-11-19T23:12:31.234Z",
-      "FQSC": "TCS",
+      "FQSC": "ACS",
       "Comparison-Form": "Comparative",
       "Subjectivity": "Subjective",
-      "Subjective-Type": "Target",
+      "Subjective-Type": "Attitude",
       "ComparisonForm-Subjectivity": "Comparative Subjective"
     },
     {
@@ -186,11 +186,11 @@
       "timestamp_subjectivity": "2025-11-19T23:12:51.833Z",
       "reliance_decision": "no",
       "timestamp_reliance": "2025-11-19T23:12:53.497Z",
-      "FQSC": "RCS",
+      "FQSC": "NCO",
       "Comparison-Form": "Comparative",
-      "Subjectivity": "Subjective",
-      "Subjective-Type": "Reason",
-      "ComparisonForm-Subjectivity": "Comparative Subjective"
+      "Subjectivity": "Objective",
+      "Subjective-Type": "None",
+      "ComparisonForm-Subjectivity": "Comparative Objective"
     },
     {
       "trial": 13,
@@ -202,11 +202,11 @@
       "timestamp_subjectivity": "2025-11-19T23:14:18.369Z",
       "reliance_decision": "yes",
       "timestamp_reliance": "2025-11-19T23:14:21.805Z",
-      "FQSC": "RCS",
+      "FQSC": "NCO",
       "Comparison-Form": "Comparative",
-      "Subjectivity": "Subjective",
-      "Subjective-Type": "Reason",
-      "ComparisonForm-Subjectivity": "Comparative Subjective"
+      "Subjectivity": "Objective",
+      "Subjective-Type": "None",
+      "ComparisonForm-Subjectivity": "Comparative Objective"
     },
     {
       "trial": 14,
@@ -234,11 +234,11 @@
       "timestamp_subjectivity": "2025-11-19T23:14:42.433Z",
       "reliance_decision": "yes",
       "timestamp_reliance": "2025-11-19T23:14:44.394Z",
-      "FQSC": "NSO",
-      "Comparison-Form": "Single",
-      "Subjectivity": "Objective",
-      "Subjective-Type": "None",
-      "ComparisonForm-Subjectivity": "Single Objective"
+      "FQSC": "YCS",
+      "Comparison-Form": "Comparative",
+      "Subjectivity": "Subjective",
+      "Subjective-Type": "Yes/No",
+      "ComparisonForm-Subjectivity": "Comparative Subjective"
     },
     {
       "trial": 16,
@@ -266,11 +266,11 @@
       "timestamp_subjectivity": "2025-11-19T23:15:07.165Z",
       "reliance_decision": "no",
       "timestamp_reliance": "2025-11-19T23:15:08.833Z",
-      "FQSC": "NCO",
+      "FQSC": "ACS",
       "Comparison-Form": "Comparative",
-      "Subjectivity": "Objective",
-      "Subjective-Type": "None",
-      "ComparisonForm-Subjectivity": "Comparative Objective"
+      "Subjectivity": "Subjective",
+      "Subjective-Type": "Attitude",
+      "ComparisonForm-Subjectivity": "Comparative Subjective"
     },
     {
       "trial": 18,

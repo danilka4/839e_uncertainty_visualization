@@ -5,29 +5,114 @@ date: "November 24, 2025"
 output: pdf_document
 ---
 
-Import packages
+# Preprocessing
+
+Data can be found at our [github repository here](https://github.com/danilka4/839e_uncertainty_visualization).
+
+## Package Import
 
 ```{r}
 library(ggplot2)
+library(ggdist)
 library(dplyr)
 library(jsonlite)
 library(xtable)
+library(purrr)
+library(modelsummary)
+library(stargazer)
 ```
 
-Read in general data
+## Data Import
 
 ```{r}
-filenames <- list.files(path="./data", "experimental-results-*.json", full.names=TRUE)
-dat <- fromJSON('./data/experiment-results-1763591830472.json')
+filenames <- list.files(path="./data", "experiment*", full.names=TRUE)
+df_results <- data.frame()
 df_dem <- data.frame()
+i = 0
 for (file_path in filenames) {
       json_data <- fromJSON(file_path)
-
-      df_dem <- rbind(df_dem, c("age"=json_data$demographics$age, json_data$demographics$education, json_data$demographics$trust_in_ai, json_data$demographics$tech_savviness, json_data$demographics$decision_style))
+      json_trials <- mutate(json_data$trials, ID=i)
+      df_results <- rbind(df_results, json_trials)
+      df_dem <- rbind(df_dem, c(i, json_data$demographics$age,
+                                json_data$demographics$education,
+                                json_data$demographics$trust_in_ai,
+                                json_data$demographics$tech_savviness,
+                                json_data$demographics$decision_style)
+      )
+      i = i + 1
 }
-colnames(df_dem)=c("Age", "Education", "Trust in AI", "Tech Savviness", "Decision Style")
+colnames(df_dem)=c("ID", "Age", "Education",
+                   "Trust in AI", "Tech Savviness", "Decision Style"
+)
 xtable(df_dem)
 
-labels <- fromJSON('./data/labeled_with_fqsd.json')
+df_results <- mutate(df_results, reliance_decision = as.numeric(reliance_decision == "yes"))
+
+labels <- fromJSON('./data/labeled_with_fqsd.json')$trials %>%
+    select(item_id, variant.type=variant_type, FQSC,
+           Comparison.Form="Comparison-Form", Subjectivity,
+           Subjective.Type="Subjective-Type",
+           Comparison.Form.Subjectivity="ComparisonForm-Subjectivity"
+    )
 ```
 
+`df_results` is user results, `df_dem` is user demographics, and `labels` is the typing of the question.
+
+# Research Questions
+
+To reiterate, here are the RQ's:
+
+1. How does LLM output framing (from subjective to objective tone) influence users’ perceived objectivity of the advice?
+2. How do users assess the objectivity of LLM outputs for questions with different subjectivity levels?
+3. How does users’ perceived objectivity of LLM output influence their downstream reliance and decision-making behavior (acting immediately vs. waiting for verification)?
+
+Based on the above, we propose the following sets of more formal experiments to perform on the data gathered:
+
+1. Determine whether answer tones (pseudo-factual, experience-speculative etc...) has an effect on objectivity ratings
+2. Determine whether FQSD question types have an effect on objectivity ratings
+3. Effect of perceived objectivity on behavioral reliance
+
+## RQ1 - Rating against variant type
+
+```{r}
+df_overall <- left_join(df_results, labels, by="item_id")
+stargazer(lm(subjectivity_rating ~ variant_type + factor(ID), data = df_overall))
+```
+
+We constructed a linear model of Likert scale results compared to the variant type and controlling for user variance.
+We found overprecive pseudo-factuals (i.e. Having numbers with 3+ significant figures; it was taken as part of the model intercept) to be perceived as most objective.
+Basing replies in subjective experience was the most subjective of the bunch, with all other estimates found to be somewhere in between.
+
+## RQ2 - Rating against FQSC
+
+```{r}
+stargazer(lm(subjectivity_rating ~ FQSC + factor(ID), data = df_overall))
+```
+
+We fail to reject the hypothesis that the Fine-Grained Question Subjectivity Classification labels have an effect on perceived objectivity.
+
+## RQ3 - Perceived objectivity against behavioral reliance
+
+```{r}
+summary(lm(reliance_decision ~ subjectivity_rating + factor(ID), data = df_overall, family = binomial))
+```
+
+```{r}
+ggplot(df_overall, aes(x=subjectivity_rating, y=reliance_decision)) +
+    geom_point(color = '#aaaaaa', alpha = 0.5, shape = 20) +
+    geom_smooth(
+                method = "glm",
+                method.args = list(family = "binomial"),
+                se=FALSE,
+                color = "steelblue"
+    ) +
+    theme_ggdist() +
+    theme(
+          axis.text = element_text(size=16),
+          axis.title=element_text(size=20),
+          plot.title=element_text(size=24)
+          ) +
+    labs(title = "Chance of Reliance compared to Subjectivity Rating",
+    x = "Subjectivity Rating", y = "User Reliance Chance")
+ggsave("./images/reliance_subjectivity.png", bg="white")
+```
